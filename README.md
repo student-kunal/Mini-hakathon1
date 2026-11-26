@@ -54,7 +54,7 @@ AttendWise/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/pragatii-paliwal/Attendance-Analyzer-Mini-Hackathon.git
+   https://github.com/student-kunal/Mini-hakathon1
    ```
 
 2. Open the project directory:
